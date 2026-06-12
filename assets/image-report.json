@@ -1,0 +1,44 @@
+[
+  {
+    "file": "antet-unic.png",
+    "source": "/opt/data/projects/GAL_Napoca_Porolissum/UNIC/tabara-unic-site/assets/antet-unic-original.png",
+    "original_px": [
+      1920,
+      480
+    ],
+    "final_px": [
+      1920,
+      480
+    ],
+    "resized": false,
+    "bytes": 186565
+  },
+  {
+    "file": "logo-unic.jpg",
+    "source": "/opt/data/.hermes/image_cache/img_00bbfe0611b4.jpg",
+    "original_px": [
+      500,
+      500
+    ],
+    "final_px": [
+      500,
+      500
+    ],
+    "resized": false,
+    "bytes": 13073
+  },
+  {
+    "file": "banner-unic.jpg",
+    "source": "/opt/data/.hermes/image_cache/img_41b585ed64b1.jpg",
+    "original_px": [
+      1600,
+      400
+    ],
+    "final_px": [
+      1600,
+      400
+    ],
+    "resized": false,
+    "bytes": 78021
+  }
+]
